@@ -1,3 +1,19 @@
+# Beck’s polynomial upper bound for fixed-step progression discrepancy
+
+## Original statement
+
+For every $\varepsilon>0$ there is a sign coloring $f\colon\mathbb{N}_{>0}\to\{-1,1\}$ and a positive integer $D$ such that, for every integer $d\ge D$, every finite arithmetic progression with common difference $d$ has absolute sign sum at most $d^{8+\varepsilon}$.
+
+## Source or original work
+
+József Beck, A Discrepancy Problem: Balancing Infinite Dimensional Vectors (2017), publisher abstract.
+
+## Definitions and assumptions
+
+One coloring works for every step above the threshold. The starting point and length are arbitrary.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
